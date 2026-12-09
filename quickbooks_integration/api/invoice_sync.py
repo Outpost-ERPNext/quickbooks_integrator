@@ -471,6 +471,7 @@ def sync_quickbooks_invoices(user=None):
                         je = frappe.get_doc("Journal Entry", existing_je)
                         frappe.db.sql("DELETE FROM `tabJournal Entry Account` WHERE parent = %s", (existing_je,))
                         frappe.db.sql("DELETE FROM `tabGL Entry` WHERE voucher_type = 'Journal Entry' AND voucher_no = %s", (existing_je,))
+                        frappe.db.sql("DELETE FROM `tabPayment Ledger Entry` WHERE voucher_type = 'Journal Entry' AND voucher_no = %s", (existing_je,))
                         for idx, acc in enumerate(accounts, 1):
                             acc_doc = frappe.new_doc("Journal Entry Account")
                             acc_doc.update(acc)
