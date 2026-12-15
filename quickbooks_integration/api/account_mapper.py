@@ -59,8 +59,8 @@ MASTER_ACCOUNT_MAP = {
     "paye": "230020 - PAYEE Payable - MTL",
     "payee": "230020 - PAYEE Payable - MTL",
     "payee payable": "230020 - PAYEE Payable - MTL",
-    "111": "229130 - Provision for Pension - MTL",
-    "pension contribution payable": "229130 - Provision for Pension - MTL",
+    "111": "226020 - Pension Contribution Payable - MTL",
+    "pension contribution payable": "226020 - Pension Contribution Payable - MTL",
 
     # 5. Inventory & Stock Assets
     "58": "120010 - Stock In Hand - Device - MTL",
@@ -277,15 +277,15 @@ MASTER_ACCOUNT_MAP = {
     "provision for leave allowance": "229060 - Provision for Leave Allowance - MTL",
     "120": "224040 - Loan Payable - MTL",
     "loan payable": "224040 - Loan Payable - MTL",
-    "26": "230010 - Corporate Income Tax Payable - MTL",
-    "income tax payable": "230010 - Corporate Income Tax Payable - MTL",
+    "26": "229170 - Provision for Income Tax - MTL",
+    "income tax payable": "229170 - Provision for Income Tax - MTL",
     "deferred revenue": "226060 - Deferred Revenue - MTL",
     "paye": "230020 - PAYEE Payable - MTL",
     "66": "226080 - Contractual Payroll Payable - MTL",
     "payroll liabilities": "226080 - Contractual Payroll Payable - MTL",
     "67": "226080 - Contractual Payroll Payable - MTL",
     "payroll clearing": "226080 - Contractual Payroll Payable - MTL",
-    "pension contribution payable": "229130 - Provision for Pension - MTL",
+    "pension contribution payable": "226020 - Pension Contribution Payable - MTL",
 }
 
 
